@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-background: #F4F7FB;
+  --color-foreground: #121417;
+  
+  --color-card: #FFFFFF;
+  --color-card-foreground: #121417;
+  
+  --color-border: #F0F2F5;
+  
+  --color-primary: #1A6CFF;
+  --color-primary-foreground: #FFFFFF;
+  
+  --color-danger: #FF4D4D;
+  --color-danger-foreground: #FFFFFF;
+
+  --color-success: #20C997;
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+:root {
+  --background: #F4F7FB;
+  --foreground: #121417;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans), Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Card utilities */
+.glass-card {
+  background: var(--color-card);
+  border: 1px solid var(--color-border);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.03);
+  border-radius: 16px;
+  transition: box-shadow 0.2s ease;
+}
+
+.glass-card:hover {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.06);
+}
+
+/* Calendar Overrides */
+.react-calendar {
+  width: 100% !important;
+  max-width: 100%;
+  background: white;
+  border: 1px solid var(--color-border) !important;
+  border-radius: 12px;
+  padding: 1rem;
+  font-family: var(--font-sans), Arial, sans-serif;
+}
+
+.react-calendar__tile--active {
+  background: var(--color-danger) !important;
+  color: white !important;
+  border-radius: 8px;
+}
+.react-calendar__tile {
+  padding: 0.75rem 0.5rem !important;
+  border-radius: 8px;
+}
+.react-calendar__tile:enabled:hover,
+.react-calendar__tile:enabled:focus {
+  background-color: #F4F7FB !important;
+}
